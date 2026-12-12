@@ -53,6 +53,7 @@ import (
 	_ "github.com/nyaruka/courier/handlers/mtn"
 	_ "github.com/nyaruka/courier/handlers/nexmo"
 	_ "github.com/nyaruka/courier/handlers/novo"
+	_ "github.com/nyaruka/courier/handlers/orange"
 	_ "github.com/nyaruka/courier/handlers/playmobile"
 	_ "github.com/nyaruka/courier/handlers/plivo"
 	_ "github.com/nyaruka/courier/handlers/redrabbit"
